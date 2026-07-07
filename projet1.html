@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Page</title>
+
+    <style>
+    
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&family=Outfit:wght@400;600;700&display=swap');
+
+
+*{
+    margin:0; 
+    padding:0;
+    box-sizing:border-box; 
+}
+body{
+    background:#f3e5d8;
+    font-family:'Outfit',sans-serif;
+    color:#5f564d;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+}
+.container{
+
+    width:700px;
+
+    background:white;
+
+    border-radius:20px;
+    padding:40px;
+
+   
+}
+
+.recipe img{
+
+    width:100%;
+    display: block;
+    margin-bottom:35px;
+}
+
+
+h1{
+
+    font-family:'Young Serif',serif;
+
+    font-size:40px;
+
+    font-weight:400;
+
+    color:#302d2c;
+
+    margin-bottom:20px;
+}
+
+h2{
+
+    font-family:'Young Serif',serif;
+
+    font-size:28px;
+
+    font-weight:400;
+
+    color:#854632;
+
+    margin-bottom:20px;
+}
+
+h3{
+
+    color:#7b284f;
+
+    font-size:20px;
+
+    margin-bottom:18px;
+}
+
+p{
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+}
+
+.preparation{
+
+    background:#fdecf7;
+
+    padding:25px 30px;
+
+    border-radius:12px;
+
+    margin:35px 0;
+}
+
+
+
+ul,
+ol{
+
+    margin-left:25px;
+
+    margin-top:15px;
+
+    margin-bottom:10px;
+}
+
+li{
+
+    padding-left:15px;
+
+    margin-bottom:12px;
+
+    line-height:1.8;
+}
+
+ul li::marker{
+
+    color:#854632;
+}
+
+ol li::marker{
+
+    color:#854632;
+
+    font-weight:bold;
+}
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+}
+
+td{
+
+    width:50%;
+
+    padding:15px 10px;
+
+    border-bottom:3px solid #e2a466;
+}
+
+td:last-child tr{
+
+    border-bottom:none;
+}
+
+td:first-child{
+
+    color:#5f564d;
+}
+
+td:last-child{
+
+    color:#854632;
+
+    font-weight:700;
+}
+    </style>
+</head>
+
+<body>
+<main class="container"> 
+    <section class="recipe">
+
+        <img src="images/omelette.jpg" alt="Simple Omelette">
+
+        <h1>Simple Omelette Recipe</h1> 
+
+        <p>
+            An easy and quick dish, perfect for any meal.
+            This classic omelette combines beaten eggs cooked
+            to perfection, optionally filled with your choice
+            of cheese, vegetables, or meats.
+        </p>
+
+    </section> 
+
+    <section class="preparation">
+
+        <h3>Preparation Time</h3>
+        <ul>
+        <li> <b> Total: </b> Approximately 10 minutes</li>
+        <li> <b> Preparation:</b> 5 minutes </li>
+        <li> <b> Cooking: </b> 5 minutes </li>
+        </ul>
+
+    </section>
+
+    <!-- Ingredients -->
+    <section class="ingredients">
+
+        <h2>Ingredients</h2>
+
+        <ul>
+            <li>2–3 large eggs</li>
+            <li>Salt, to taste</li>
+            <li>Pepper, to taste</li>
+            <li>1 tablespoon butter or oil</li>
+            <li>Optional fillings: cheese, vegetables, cooked meat, herbs</li>
+        </ul>
+
+    </section>
+
+    <!-- Instructions -->
+    <section class="instructions">
+
+        <h2>Instructions</h2>
+
+        <ol style="list-style-type: upper-roman;">
+
+            <li>
+                <strong>Beat the eggs:</strong>
+                In a bowl, beat the eggs with a pinch of salt and pepper until well mixed.
+            </li>
+
+            <li>
+                <strong>Heat the pan:</strong>
+                Place a non-stick frying pan over medium heat and add butter or oil.
+            </li>
+
+            <li>
+                <strong>Cook the omelette:</strong>
+                Pour in the eggs and allow them to cook gently.
+            </li>
+
+            <li>
+                <strong>Add fillings:</strong>
+                Add cheese, vegetables, or cooked meat before folding.
+            </li>
+
+            <li>
+                <strong>Fold and serve:</strong>
+                Fold the omelette in half and serve immediately.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- Nutrition -->
+    <section class="nutrition">
+
+        <h2>Nutrition</h2>
+
+        <p>
+            The table below shows nutritional values per serving without additional fillings.
+        </p>
+
+        <table>
+
+            <tr>
+                <td>Calories</td>
+                <td><strong>277 kcal</strong></td>
+            </tr>
+
+            <tr>
+                <td>Carbs</td>
+                <td><strong>0 g</strong></td>
+            </tr>
+
+            <tr>
+                <td>Protein</td>
+                <td><strong>20 g</strong></td>
+            </tr>
+
+            <tr>
+                <td>Fat</td>
+                <td><strong>22 g</strong></td>
+            </tr>
+
+        </table>
+
+    </section>
+
+</main>
+
+</body>
+</html>
